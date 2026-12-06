@@ -1,0 +1,360 @@
+{
+  "generatedAt": "2026-12-06T15:33:51.987Z",
+  "company": {
+    "name": "Freshworks Inc.",
+    "ticker": "FRSH",
+    "exchange": "NASDAQ",
+    "cik": "0001544522",
+    "foundedYear": 2010,
+    "originCity": "Chennai, India",
+    "headquarters": "San Mateo, California, USA",
+    "industry": "Enterprise SaaS (CX, ITSM & CRM)",
+    "employeesApprox": 5300,
+    "website": "https://www.freshworks.com/",
+    "leadershipPage": "https://www.freshworks.com/company/leadership/",
+    "aboutPage": "https://www.freshworks.com/company/about/",
+    "careersPage": "https://www.freshworks.com/company/careers/",
+    "linkedin": "https://www.linkedin.com/company/freshworks/",
+    "twitter": "https://x.com/freshworksinc",
+    "youtube": "https://www.youtube.com/@freshworksinc",
+    "github": "https://github.com/freshworks-developers",
+    "wikipedia": "https://en.wikipedia.org/wiki/Freshworks",
+    "secEdgar": "https://www.sec.gov/edgar/browse/?CIK=0001544522"
+  },
+  "financials": [
+    {
+      "fiscalYear": "FY 2024",
+      "revenueUsdMillions": 720.4,
+      "yoyGrowthPct": 21,
+      "gaapOperatingIncomeUsdMillions": null,
+      "status": "REPORTED",
+      "source": "SEC 10-K"
+    },
+    {
+      "fiscalYear": "FY 2025",
+      "revenueUsdMillions": 838.8,
+      "yoyGrowthPct": 16.4,
+      "gaapOperatingIncomeUsdMillions": 13.2,
+      "status": "REPORTED",
+      "source": "Freshworks FY25 Release / SEC"
+    }
+  ],
+  "executives": [
+    {
+      "id": "dennis-woodside",
+      "name": "Dennis Woodside",
+      "designation": "Chief Executive Officer & President",
+      "roleCategory": "C-Suite",
+      "tier": 1,
+      "location": "San Mateo, CA",
+      "tenureStart": "2022 (CEO since Oct 2024)",
+      "background": "Former COO of Dropbox, President of Impossible Foods, CEO of Motorola Mobility, and senior Google executive.",
+      "linkedinUrl": "https://www.linkedin.com/in/dwoodside/",
+      "linkedinVerifiedDirect": true,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "girish-mathrubootham",
+      "name": "Girish Mathrubootham",
+      "designation": "Founder & Executive Chairman",
+      "roleCategory": "Founders",
+      "tier": 1,
+      "location": "San Mateo, CA / Chennai",
+      "tenureStart": "2010",
+      "background": "Co-founded Freshdesk (now Freshworks) in 2010 in Chennai; served as CEO through the 2021 NASDAQ IPO; Founding Partner at Together Fund.",
+      "linkedinUrl": "https://www.linkedin.com/in/girishmathrubootham/",
+      "linkedinVerifiedDirect": true,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "tyler-sloat",
+      "name": "Tyler Sloat",
+      "designation": "Chief Financial Officer & Chief Operating Officer",
+      "roleCategory": "Finance & Ops",
+      "tier": 2,
+      "location": "San Mateo, CA",
+      "tenureStart": "2020",
+      "background": "Joined as CFO in 2020 to lead the 2021 NASDAQ IPO and expanded role to COO; previously CFO at Zuora.",
+      "linkedinUrl": "https://www.linkedin.com/in/tylersloat/",
+      "linkedinVerifiedDirect": true,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "murali-swaminathan",
+      "name": "Murali Swaminathan",
+      "designation": "Chief Technology Officer",
+      "roleCategory": "Product & Tech",
+      "tier": 2,
+      "location": "San Mateo, CA",
+      "tenureStart": "2024",
+      "background": "Appointed CTO in Sep 2024 to lead engineering and architecture; previously VP of Engineering at ServiceNow, Recommind, and CA Technologies.",
+      "linkedinUrl": "https://www.linkedin.com/in/muraliswaminathan/",
+      "linkedinVerifiedDirect": true,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "ryan-manning",
+      "name": "Ryan Manning",
+      "designation": "Chief Product & Technology Officer",
+      "roleCategory": "Product & Tech",
+      "tier": 2,
+      "location": "San Mateo, CA",
+      "tenureStart": "2026",
+      "background": "Appointed CPTO in Aug 2026 to unify product and engineering strategy across Freshdesk, Freshservice, and Freddy AI.",
+      "linkedinUrl": "https://www.linkedin.com/search/results/people/?keywords=Ryan%20Manning%20Freshworks",
+      "linkedinVerifiedDirect": false,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "kady-srinivasan",
+      "name": "Kady Srinivasan",
+      "designation": "Chief Marketing Officer",
+      "roleCategory": "C-Suite",
+      "tier": 2,
+      "location": "San Mateo, CA",
+      "tenureStart": "2026",
+      "background": "Joined as CMO in Jan 2026; previously led global marketing at Dropbox, Klaviyo, and You.com.",
+      "linkedinUrl": "https://www.linkedin.com/search/results/people/?keywords=Kady%20Srinivasan%20Freshworks",
+      "linkedinVerifiedDirect": false,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "johanna-jackman",
+      "name": "Johanna Jackman",
+      "designation": "Chief People Officer",
+      "roleCategory": "Finance & Ops",
+      "tier": 2,
+      "location": "San Mateo, CA",
+      "tenureStart": "2023",
+      "background": "Joined in Aug 2023 to lead global people strategy; previously held HR leadership roles at LinkedIn, Pure Storage, and Microsoft.",
+      "linkedinUrl": "https://www.linkedin.com/search/results/people/?keywords=Johanna%20Jackman%20Freshworks",
+      "linkedinVerifiedDirect": false,
+      "officialBioUrl": "https://www.freshworks.com/company/leadership/",
+      "status": "REPORTED"
+    },
+    {
+      "id": "shan-krishnasamy",
+      "name": "Shan Krishnasamy",
+      "designation": "Co-Founder & Former CTO",
+      "roleCategory": "Founders",
+      "tier": 2,
+      "location": "Chennai, India",
+      "tenureStart": "2010 – 2022",
+      "background": "Co-founded Freshworks in 2010 in Chennai and architected early core SaaS products as founding CTO.",
+      "linkedinUrl": "https://www.linkedin.com/search/results/people/?keywords=Shan%20Krishnasamy%20Freshworks",
+      "linkedinVerifiedDirect": false,
+      "officialBioUrl": "https://en.wikipedia.org/wiki/Freshworks",
+      "status": "REPORTED"
+    }
+  ],
+  "locations": [
+    {
+      "id": "san-mateo",
+      "city": "San Mateo, CA",
+      "region": "North America",
+      "type": "Global Headquarters",
+      "address": "2950 S Delaware St, Suite 201, San Mateo, CA 94403, USA"
+    },
+    {
+      "id": "bellevue",
+      "city": "Bellevue, WA",
+      "region": "North America",
+      "type": "US Regional Hub",
+      "address": "Bellevue, Washington, USA"
+    },
+    {
+      "id": "chennai",
+      "city": "Chennai",
+      "region": "India",
+      "type": "Founding & Primary R&D Hub",
+      "address": "Global Infocity Park, Perungudi, Chennai, Tamil Nadu 600096"
+    },
+    {
+      "id": "bengaluru",
+      "city": "Bengaluru",
+      "region": "India",
+      "type": "Engineering & AI Hub",
+      "address": "RMZ Infinity, Benniganahalli, Bengaluru, Karnataka 560016"
+    },
+    {
+      "id": "hyderabad",
+      "city": "Hyderabad",
+      "region": "India",
+      "type": "Engineering Hub",
+      "address": "Hyderabad, Telangana, India"
+    },
+    {
+      "id": "london",
+      "city": "London",
+      "region": "EMEA",
+      "type": "UK & EMEA Hub",
+      "address": "London, United Kingdom"
+    },
+    {
+      "id": "berlin",
+      "city": "Berlin",
+      "region": "EMEA",
+      "type": "DACH Hub",
+      "address": "Berlin, Germany"
+    },
+    {
+      "id": "paris",
+      "city": "Paris",
+      "region": "EMEA",
+      "type": "France Hub",
+      "address": "Paris, France"
+    },
+    {
+      "id": "utrecht",
+      "city": "Utrecht",
+      "region": "EMEA",
+      "type": "Benelux Hub",
+      "address": "Utrecht, Netherlands"
+    },
+    {
+      "id": "singapore",
+      "city": "Singapore",
+      "region": "APAC",
+      "type": "ASEAN Hub",
+      "address": "Singapore"
+    },
+    {
+      "id": "sydney",
+      "city": "Sydney",
+      "region": "APAC",
+      "type": "ANZ Hub",
+      "address": "Sydney, Australia"
+    },
+    {
+      "id": "melbourne",
+      "city": "Melbourne",
+      "region": "APAC",
+      "type": "ANZ Hub",
+      "address": "Melbourne, Australia"
+    }
+  ],
+  "network": [
+    {
+      "name": "Accel",
+      "category": "Investor",
+      "region": "Global VC",
+      "detail": "Early and multi-stage institutional venture investor prior to 2021 IPO."
+    },
+    {
+      "name": "CapitalG",
+      "category": "Investor",
+      "region": "USA",
+      "detail": "Alphabet's independent growth fund; backed Freshworks pre-IPO."
+    },
+    {
+      "name": "Sequoia Capital",
+      "category": "Investor",
+      "region": "Global VC",
+      "detail": "Major pre-IPO institutional growth investor."
+    },
+    {
+      "name": "Tiger Global Management",
+      "category": "Investor",
+      "region": "USA",
+      "detail": "Late-stage pre-IPO institutional investor."
+    },
+    {
+      "name": "Device42",
+      "category": "Acquisition",
+      "region": "USA",
+      "detail": "Acquired in 2024 (~$230M total consideration) to power enterprise IT Asset Management."
+    },
+    {
+      "name": "AnsweriQ",
+      "category": "Acquisition",
+      "region": "USA",
+      "detail": "AI/ML customer service automation platform acquired to enhance Freddy AI."
+    },
+    {
+      "name": "Natero",
+      "category": "Acquisition",
+      "region": "USA / Ireland",
+      "detail": "Customer success management software integrated into Freshworks CX suite."
+    },
+    {
+      "name": "Konotor",
+      "category": "Acquisition",
+      "region": "India",
+      "detail": "Mobile-first conversational messaging platform acquired in 2015."
+    },
+    {
+      "name": "Frilp",
+      "category": "Acquisition",
+      "region": "India",
+      "detail": "Social recommendation technology startup acquired in 2015."
+    },
+    {
+      "name": "Framebench",
+      "category": "Acquisition",
+      "region": "India",
+      "detail": "Cloud collaboration workspace acquired in 2016."
+    },
+    {
+      "name": "1CLICK.io",
+      "category": "Acquisition",
+      "region": "Europe",
+      "detail": "Video chat and co-browsing support technology acquired in 2015."
+    },
+    {
+      "name": "Freshworks Technologies Pvt. Ltd.",
+      "category": "Subsidiary",
+      "region": "India",
+      "detail": "Primary Indian R&D and operations subsidiary (SEC Exhibit 21)."
+    },
+    {
+      "name": "Freshworks Technologies UK Ltd.",
+      "category": "Subsidiary",
+      "region": "UK",
+      "detail": "United Kingdom operating subsidiary."
+    },
+    {
+      "name": "Freshworks GmbH",
+      "category": "Subsidiary",
+      "region": "Germany",
+      "detail": "German operating subsidiary."
+    },
+    {
+      "name": "Freshworks SAS",
+      "category": "Subsidiary",
+      "region": "France",
+      "detail": "French operating subsidiary."
+    },
+    {
+      "name": "Freshworks Technologies Pte. Ltd.",
+      "category": "Subsidiary",
+      "region": "Singapore",
+      "detail": "Singapore APAC operating subsidiary."
+    },
+    {
+      "name": "Freshworks Australia Pty. Ltd.",
+      "category": "Subsidiary",
+      "region": "Australia",
+      "detail": "Australian operating subsidiary."
+    },
+    {
+      "name": "Freshworks Technologies B.V.",
+      "category": "Subsidiary",
+      "region": "Netherlands",
+      "detail": "Dutch operating subsidiary."
+    }
+  ],
+  "audit": {
+    "totalExecutives": 8,
+    "totalLocations": 12,
+    "totalNetworkEntities": 18,
+    "missingDirectLinkedIn": 4,
+    "rawScrapePresent": false
+  },
+  "rawScrapeTimestamp": null
+}

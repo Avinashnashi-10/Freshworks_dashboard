@@ -1,0 +1,13 @@
+id,city,region,type,address
+san-mateo,"San Mateo, CA",North America,Global Headquarters,"2950 S Delaware St, Suite 201, San Mateo, CA 94403, USA"
+bellevue,"Bellevue, WA",North America,US Regional Hub,"Bellevue, Washington, USA"
+chennai,Chennai,India,Founding & Primary R&D Hub,"Global Infocity Park, Perungudi, Chennai, Tamil Nadu 600096"
+bengaluru,Bengaluru,India,Engineering & AI Hub,"RMZ Infinity, Benniganahalli, Bengaluru, Karnataka 560016"
+hyderabad,Hyderabad,India,Engineering Hub,"Hyderabad, Telangana, India"
+london,London,EMEA,UK & EMEA Hub,"London, United Kingdom"
+berlin,Berlin,EMEA,DACH Hub,"Berlin, Germany"
+paris,Paris,EMEA,France Hub,"Paris, France"
+utrecht,Utrecht,EMEA,Benelux Hub,"Utrecht, Netherlands"
+singapore,Singapore,APAC,ASEAN Hub,Singapore
+sydney,Sydney,APAC,ANZ Hub,"Sydney, Australia"
+melbourne,Melbourne,APAC,ANZ Hub,"Melbourne, Australia"
